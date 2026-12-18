@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#10251b"><title>ATF Jungle Survival</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="game"></div>
+<header><strong>🌲 ATF JUNGLE SURVIVAL</strong><span id="level">LEVEL 1 · EXPEDITION</span></header>
+<div id="mission"><b id="missionTitle">MISSION 1 · GATHER WOOD</b><div id="missionText">Collect 5 logs for the cabin foundation.</div><div class="meter"><i id="missionBar"></i></div></div>
+<div id="stats"><span>🪵 <b id="wood">0</b></span><span>🍎 <b id="fruit">0</b></span><span>🥕 <b id="veg">0</b></span><span>🍲 <b id="meals">0</b></span><span>🏠 <b id="build">0%</b></span></div>
+<div id="notice" aria-live="polite"></div>
+<div id="vehiclePanel" class="hidden"><b id="vehicleName">ATV</b><span id="vehicleSpeed">0 km/h</span></div>
+<div id="controls">
+ <div class="pad"><button data-key="forward">▲</button><div><button data-key="left">◀</button><button data-key="back">▼</button><button data-key="right">▶</button></div></div>
+ <div class="actions"><button id="action">INTERACT</button><button id="ride">RIDE / EXIT</button><button id="camera">CAMERA</button><button id="switch">TEAM</button></div>
+</div>
+<div id="menu"><div class="card"><h1>ATF JUNGLE SURVIVAL</h1><h3>THE ULTIMATE EXPEDITION</h3><p>Explore connected forests, gather resources, build your cabin, drive off-road vehicles and ride ATVs.</p><button id="start">START ADVENTURE</button><button id="continue">CONTINUE SAVED GAME</button><small>Offline single-player · Progress saved on this device</small></div></div>
+<div id="pauseMenu" class="hidden"><div class="card"><h2>PAUSED</h2><button id="resume">RESUME</button><button id="save">SAVE GAME</button><button id="home">MAIN MENU</button></div></div>
+<script type="module" src="game.js"></script><script>if('serviceWorker' in navigator) addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script>
+</body></html>
