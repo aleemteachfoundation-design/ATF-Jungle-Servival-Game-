@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10251b">
+<title>ATF Jungle Survival</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="game"></div>
+<header><strong>🌲 ATF JUNGLE SURVIVAL</strong><span id="level">LEVEL 1 · EXPEDITION</span></header>
+<div id="mission"><b id="missionTitle">MISSION 1 · GATHER WOOD</b><div id="missionText">Collect wood and build your cabin.</div><div class="meter"><i id="missionBar"></i></div></div>
+<div id="stats"><span>🪵 <b id="wood">0</b></span><span>🍎 <b id="fruit">0</b></span><span>🥕 <b id="veg">0</b></span><span>🍲 <b id="meals">0</b></span><span>🏠 <b id="build">0%</b></span></div>
+<div id="notice" aria-live="polite"></div>
+<div id="vehiclePanel" class="hidden"><b id="vehicleName">ATV</b><span id="vehicleSpeed">0 km/h</span></div>
+<div id="controls">
+ <div class="pad"><button data-key="forward">▲</button><div><button data-key="left">◀</button><button data-key="back">▼</button><button data-key="right">▶</button></div></div>
+ <div class="actions"><button id="action">INTERACT</button><button id="ride">RIDE / EXIT</button><button id="camera">CAMERA</button><button id="switch">TEAM</button></div>
+</div>
+<div id="menu"><div class="card"><h1>ATF JUNGLE SURVIVAL</h1><h3>THE ULTIMATE EXPEDITION</h3><p>Explore the forest, gather resources, build your cabin and ride off-road vehicles.</p><button id="start">START ADVENTURE</button><button id="continue">CONTINUE SAVED GAME</button><small>Online game · Progress saved on this device</small></div></div>
+<div id="pauseMenu" class="hidden"><div class="card"><h2>PAUSED</h2><button id="resume">RESUME</button><button id="save">SAVE GAME</button><button id="home">MAIN MENU</button></div></div>
+<script type="module" src="./game.js"></script>
+<script>
+/* Remove the old offline worker so GitHub Pages always loads current online files. */
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(reg => reg.unregister())).catch(()=>{});
+}
+</script>
+</body>
+</html>
